@@ -1,0 +1,34 @@
+{
+  "name": "onchain-coffee-tips-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Monorepo for Onchain Coffee Tips DApp - Frontend, Smart Contracts, and Backend",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "contracts:build": "yarn workspace @coffee-tips/contracts compile",
+    "contracts:test": "yarn workspace @coffee-tips/contracts test",
+    "contracts:deploy": "yarn workspace @coffee-tips/contracts deploy",
+    "frontend:dev": "yarn workspace @coffee-tips/frontend dev",
+    "frontend:build": "yarn workspace @coffee-tips/frontend build",
+    "backend:dev": "yarn workspace @coffee-tips/backend dev",
+    "backend:build": "yarn workspace @coffee-tips/backend build",
+    "install:all": "yarn install",
+    "clean": "yarn workspaces run clean"
+  },
+  "keywords": [
+    "ethereum",
+    "base",
+    "solidity",
+    "dapp",
+    "tips",
+    "monorepo"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0",
+    "yarn": ">=1.22.0"
+  }
+}
